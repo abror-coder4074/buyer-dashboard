@@ -1,36 +1,36 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Кабинет покупателя — демо-прототип
 
-## Getting Started
+Демонстрационный интерфейс личного кабинета покупателя для отслеживания обработки заявки, сопоставления товаров и просмотра информации по счёту.
 
-First, run the development server:
+**Статус проекта:** демонстрационный прототип.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## Возможности
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+- Просмотр номера заявки и информации о плательщике.
+- Отображение этапов обработки заявки.
+- Переключение демонстрационных состояний заявки.
+- Просмотр 10 товарных позиций: 9 сопоставленных и 1 ожидающей обработки.
+- Отображение исходного наименования товара и предложения поставщика.
+- Отображение количества, единиц измерения, цены, суммы и срока поставки, если он известен.
+- Отображение предварительной суммы по 9 сопоставленным позициям — 131 786 ₽.
+- Отдельное отображение статуса обработки заявки и статуса оплаты.
+- Скачивание демонстрационного счёта в PDF.
+- Адаптивная версия для мобильных устройств и компьютеров.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Технологии
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- Next.js
+- React
+- TypeScript
+- Tailwind CSS
+- CSS
+- JSON — демонстрационные данные
 
-## Learn More
+## Локальный запуск
 
-To learn more about Next.js, take a look at the following resources:
+Требуется установленный Node.js и npm.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+1. Клонируйте репозиторий:
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+   ```bash
+   git clone <REPOSITORY_URL>
